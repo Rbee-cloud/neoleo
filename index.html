@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LeoCytte | Shaping Pharma Success, Worldwide</title>
+    <meta name="description" content="LeoCytte is a premier global pharmaceutical consulting firm with 25+ years of experience, specializing in market entry, regulatory strategy, and commercialization for injectable and critical care products." />
+    <meta name="keywords" content="pharmaceutical consulting, global market entry, injectable products, critical care, pharma commercialization, regulatory consultation, LeoCytte, life sciences consulting" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              'exo': ['"Exo 2"', 'sans-serif'],
+            },
+            colors: {
+              'brand-blue': '#0D47A1',
+              'brand-blue-dark': '#0a3a82',
+              'brand-orange': '#FF6F00',
+              'brand-orange-dark': '#e66400',
+              'light-gray': '#f8f9fa',
+              'dark-navy': '#051937',
+            },
+            keyframes: {
+              'fade-in-up': {
+                '0%': { opacity: '0', transform: 'translateY(30px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'count-up': {
+                'from': { '--num': 0 },
+                'to': { '--num': 1 },
+              }
+            },
+            animation: {
+              'fade-in-up': 'fade-in-up 0.8s cubic-bezier(0.215, 0.610, 0.355, 1.000) forwards',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      .animated-section {
+        opacity: 0;
+      }
+      .animated-section.is-visible {
+        animation: fade-in-up 1s ease-out forwards;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
